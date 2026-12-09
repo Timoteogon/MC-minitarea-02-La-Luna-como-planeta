@@ -34,7 +34,7 @@ Se escribió y corrió en Google Colab. Abre el notebook y ejecuta las celdas en
 
 ## Uso de IA
 
-Se usó Claude (Anthropic) como asistente para la gráfica y para revisar y redactar las celdas de texto. El código fue revisado y el profesor lo evaluó como parte del curso.
+Se usó Claude (Anthropic) como asistente para la gráfica y para revisar las celdas de texto. El código fue revisado y el profesor lo evaluó como parte del curso.
 
 ## Licencia
 
